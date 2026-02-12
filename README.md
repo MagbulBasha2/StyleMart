@@ -241,37 +241,13 @@ The app uses a pink-based Material Design 3 color scheme:
 
 ---
 
-## 🤝 Contributing
 
-Contributions are welcome! Please follow these steps:
-
-1. Fork the repository
-2. Create a feature branch (`git checkout -b feature/AmazingFeature`)
-3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
-4. Push to the branch (`git push origin feature/AmazingFeature`)
-5. Open a Pull Request
-
-### Coding Guidelines
-- Follow Kotlin coding conventions
-- Write meaningful commit messages
-- Add comments for complex logic
-- Update documentation as needed
-- Ensure all tests pass before submitting PR
-
----
-
-## 📄 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
----
 
 ## 👨‍💻 Author
 
 **Magbul Basha**
 
 - GitHub: [@MagbulBasha2](https://github.com/MagbulBasha2)
-- LinkedIn: [Connect with me](https://www.linkedin.com/in/magbulbasha)
 
 ---
 
@@ -284,22 +260,3 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ---
 
-## 📞 Support
-
-If you encounter any issues or have questions:
-- 🐛 [Open an Issue](https://github.com/MagbulBasha2/StyleMart/issues)
-- 💬 [Start a Discussion](https://github.com/MagbulBasha2/StyleMart/discussions)
-- 📧 Email: your.email@example.com
-
----
-
-## ⭐ Show Your Support
-
-If you find this project helpful, please consider giving it a ⭐ on GitHub!
-
----
-
-<div align="center">
-  <p>Made with ❤️ using Jetpack Compose</p>
-  <p>© 2025 StyleMart. All rights reserved.</p>
-</div>
