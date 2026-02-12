@@ -1,7 +1,7 @@
 # StyleMart 🛍️
 
 <div align="center">
-  <img src="screenshots/Home.png" alt="StyleMart Logo" width="200"/>
+  <img src="Screenshots/Home.png" alt="StyleMart Logo" width="200"/>
   <p><strong>A Modern Android E-Commerce Application</strong></p>
   <p>Built with Jetpack Compose and Material Design 3</p>
 </div>
@@ -42,25 +42,25 @@ The app allows users to browse fashion items across multiple categories, manage 
   <table>
     <tr>
       <td align="center">
-        <img src="screenshots/Home.png" width="250" alt="Home Screen"/><br/>
+        <img src="Screenshots/Home.png" width="250" alt="Home Screen"/><br/>
         <sub><b>Home Screen</b></sub>
       </td>
       <td align="center">
-        <img src="screenshots/Navigation.png" width="250" alt="Category Filter"/><br/>
+        <img src="Screenshots/Navigation.png" width="250" alt="Category Filter"/><br/>
         <sub><b>Category Filtering</b></sub>
       </td>
       <td align="center">
-        <img src="screenshots/Screen3.png" width="250" alt="Product Browse"/><br/>
+        <img src="Screenshots/Screen3.png" width="250" alt="Product Browse"/><br/>
         <sub><b>Browse Products</b></sub>
       </td>
     </tr>
     <tr>
       <td align="center">
-        <img src="screenshots/CartDetails.png" width="250" alt="Shopping Cart"/><br/>
+        <img src="Screenshots/CartDetails.png" width="250" alt="Shopping Cart"/><br/>
         <sub><b>Shopping Cart</b></sub>
       </td>
       <td align="center">
-        <img src="screenshots/OrderedPlaced.png" width="250" alt="Empty Cart"/><br/>
+        <img src="Screenshots/OrderedPlaced.png" width="250" alt="Empty Cart"/><br/>
         <sub><b>Order Confirmation</b></sub>
       </td>
     </tr>
@@ -120,7 +120,7 @@ StyleMart/
 │   │   │       └── AndroidManifest.xml
 │   │   └── test/                              # Unit tests
 │   └── build.gradle.kts
-├── screenshots/                                # App screenshots
+├── Screenshots/                                # App screenshots
 └── README.md
 ```
 
