@@ -23,7 +23,7 @@ StyleMart is a modern Android e-commerce application built using **Jetpack Compo
 
 1.  Clone the repository:
     ```bash
-    git clone https://github.com/MagbulBasha2/StyleMart.git
+    git clone https://github.com/YOUR_USERNAME/StyleMart.git
     ```
 2.  Open the project in **Android Studio**.
 3.  Build and run the app on an emulator or a physical device.
